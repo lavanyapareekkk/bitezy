@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bitezy – Food delivery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Outfit:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo">bite<span>zy</span></div>
+  <button class="loc" id="locBtn"><b>Deliver to</b><span id="locText">Koramangala, Bengaluru</span></button>
+  <button class="cartBtn" id="cartBtn" aria-label="Open cart">🛒<span id="cartCount">0</span></button>
+</header>
+
+<section class="hero">
+  <div class="heroTxt">
+    <h1>Craving something?<br>We'll bring it hot.</h1>
+    <p>Order from the best kitchens near you.</p>
+    <div class="sbox"><span>🔍</span><input id="search" type="search" placeholder="Search “biryani”, “pizza”, “dosa”…"></div>
+  </div>
+  <div class="promos">
+    <div class="promo p1"><b>50% OFF</b><span>up to ₹100 · code BITEZY50</span></div>
+    <div class="promo p2"><b>₹75 OFF</b><span>above ₹199 · code FIRST75</span></div>
+    <div class="promo p3"><b>FREE delivery</b><span>on orders above ₹399</span></div>
+  </div>
+</section>
+
+<main>
+  <h2 class="sec">What's on your mind?</h2>
+  <div class="cats" id="cats"></div>
+  <div class="filters">
+    <label class="chip"><input type="checkbox" id="vegOnly"> Pure veg</label>
+    <label class="chip"><input type="checkbox" id="rated"> Rating 4.0+</label>
+    <select id="sort">
+      <option value="rel">Relevance</option>
+      <option value="rating">Rating: high to low</option>
+      <option value="time">Delivery time</option>
+      <option value="cost">Cost: low to high</option>
+    </select>
+  </div>
+  <h2 class="sec" id="count"></h2>
+  <div class="grid" id="grid"></div>
+</main>
+
+<footer>Bitezy · Demo project built with HTML, CSS, JavaScript &amp; Node.js</footer>
+
+<button class="fbar" id="fbar"><span id="fbInfo"></span><b>View cart ›</b></button>
+<div class="overlay" id="overlay"></div>
+<aside class="modal" id="menuModal" aria-hidden="true"><button class="close" data-close>✕</button><div id="menuBody"></div></aside>
+<aside class="drawer" id="cartDrawer" aria-hidden="true">
+  <div class="dhead"><h3>Your cart</h3><button class="close" data-close>✕</button></div>
+  <div id="cartBody"></div>
+</aside>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
